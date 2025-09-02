@@ -1,0 +1,4 @@
+Model,Validation_RMSE,Parameters
+Random Forest,71581.30125651103,Optimized
+LightGBM,71673.70149927556,Optimized
+XGBoost,71791.61310348166,Optimized

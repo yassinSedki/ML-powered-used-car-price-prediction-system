@@ -1,0 +1,217 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PIPFILE.lock
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Poetry
+.venv/
+poetry.lock
+__pypackages__/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Machine Learning Models
+*.pkl
+*.joblib
+*.h5
+*.model
+*.onnx
+*.pb
+*.pth
+*.pt
+*.weights
+
+# Model artifacts and data
+models/*.npy
+models/backups/
+models/versions/
+checkpoints/
+runs/
+tensorboard_logs/
+mlruns/
+
+# Large datasets (uncomment if needed)
+# dataset/*.csv
+# data/raw/
+# data/processed/
+
+# Data files (keep structure but ignore large datasets)
+# Uncomment if you want to ignore dataset files
+# dataset/*.csv
+
+# Logs
+logs/
+*.log
+*.log.*
+log/
+log.txt
+
+# Node.js (Frontend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React build
+frontend/build/
+frontend/dist/
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+docker-compose.*.yml
+!docker-compose.yml
+!docker-compose.prod.yml
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# FastAPI
+.pytest_cache/
+
+# Database
+*.db
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+
+# IDE
+*.sublime-project
+*.sublime-workspace
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Secrets and keys
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+api_keys.txt
+
+# Local configuration
+config.local.json
+settings.local.py
+local_settings.py
+
+# Development tools
+.pre-commit-config.yaml
+.flake8
+.bandit
+.safety
+
+# Jupyter notebook outputs
+*.ipynb
+!notebooks/*.ipynb
+
+# Testing
+.tox/
+.nox/
+nosetests.xml
+cover/
+
+# Profiling
+*.prof
+*.lprof
+*.pstats
+
+# Documentation builds
+docs/_build/
+docs/build/
+site/
+
+# Additional temporary files
+*.orig
+*.rej
+.#*
+#*#

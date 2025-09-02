@@ -1,0 +1,39 @@
+# Testing dependencies for the Used Cars Price Prediction API
+
+# Core testing framework
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+pytest-mock>=3.10.0
+
+# HTTP testing
+httpx>=0.24.0
+requests>=2.28.0
+
+# Coverage reporting (optional)
+pytest-cov>=4.0.0
+
+# Performance and parallel testing (optional)
+pytest-xdist>=3.0.0
+pytest-timeout>=2.1.0
+pytest-benchmark>=4.0.0
+
+# Test data generation
+faker>=18.0.0
+factory-boy>=3.2.0
+
+# Mocking and fixtures
+responses>=0.23.0
+freezegun>=1.2.0
+
+# Database testing (if needed)
+pytest-postgresql>=5.0.0
+
+# Linting and code quality (optional)
+pytest-flake8>=1.1.0
+pytest-mypy>=0.10.0
+
+# HTML reporting
+pytest-html>=3.1.0
+
+# JSON reporting
+pytest-json-report>=1.5.0

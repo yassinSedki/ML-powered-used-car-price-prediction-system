@@ -1,0 +1,11 @@
+{
+  "n_features": 87,
+  "n_samples_train": 150826,
+  "n_samples_val": 37707,
+  "n_samples_test": 125690,
+  "target_mean": 43878.01617753921,
+  "target_std": 78819.52225446468,
+  "feature_engineering_version": "2.0",
+  "random_state": 42,
+  "processing_date": "2025-08-30T01:05:49.262822"
+}
